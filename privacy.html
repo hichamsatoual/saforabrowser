@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Safora Browser</title>
+  <meta name="description" content="Safora Browser privacy policy: your browsing stays on your computer." />
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/brand/favicon.ico" sizes="any" />
+  <link rel="canonical" href="https://saforabrowser.com/privacy.html" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .doc { padding: 130px 0 90px; }
+    .doc h1 { font-size: clamp(34px, 5vw, 50px); font-weight: 800; }
+    .doc h2 { font-size: 24px; margin: 44px 0 12px; }
+    .doc p, .doc li { color: var(--text); }
+    .doc ul { padding-inline-start: 22px; display: flex; flex-direction: column; gap: 8px; }
+    .doc .lead { margin-top: 12px; }
+    .doc code { background: var(--mint); padding: 2px 7px; border-radius: 6px; font-size: 15px; }
+    .callout { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 26px; margin-top: 30px; box-shadow: var(--shadow); }
+  </style>
+</head>
+<body>
+  <header class="nav scrolled">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><img src="assets/brand/safora-icon.svg" alt="" width="36" height="36" /><span>Safora</span></a>
+      <div class="nav-right"><a href="index.html#download" class="btn btn-sm btn-primary">Download</a></div>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="container narrow">
+      <h1>Privacy Policy</h1>
+      <p class="lead">Safora is built to protect you, not to watch you.</p>
+
+      <div class="callout">
+        <strong>In short:</strong> Safora has no account, no analytics and no tracking. Your browsing history,
+        settings and blocked attempts stay on your computer. The AI image filter runs on your computer — no image is ever uploaded.
+      </div>
+
+      <h2>What stays on your computer</h2>
+      <ul>
+        <li>Your browsing history, bookmarks, downloads list and settings</li>
+        <li>Your blocked-attempts history</li>
+        <li>Your password (stored only as a secure hash, never in plain text)</li>
+        <li>Every image checked by the image filter</li>
+      </ul>
+
+      <h2>What goes over the internet</h2>
+      <ul>
+        <li><strong>The websites you visit</strong>, as with any browser.</li>
+        <li><strong>DNS lookups</strong> go to Cloudflare's family-safe DNS (<code>family.cloudflare-dns.com</code>) to block adult sites.</li>
+        <li><strong>Blocklist updates</strong> are downloaded about once a week.</li>
+        <li><strong>Ad-blocking lists</strong> are downloaded about once a week.</li>
+        <li><strong>Website icons</strong> for bookmarks are loaded from DuckDuckGo's icon service.</li>
+        <li><strong>App updates</strong> are checked on GitHub Releases.</li>
+        <li><strong>Extensions</strong> you choose to install are downloaded from the Chrome Web Store.</li>
+        <li><strong>Accountability emails</strong>, only if you turn them on. They are sent from <em>your own</em> email account to the partner <em>you</em> choose, and contain the site name and reason of blocked attempts, settings changes and a weekly summary. Your email app password is encrypted with Windows data protection.</li>
+      </ul>
+
+      <h2>This website</h2>
+      <p>This website sets no cookies and uses no analytics. To show the download counter, your browser asks GitHub's public API for release information; GitHub's own privacy policy applies to that request. Your language choice is remembered in your browser's local storage.</p>
+
+      <h2>Deleting your data</h2>
+      <p>Uninstall Safora, then delete these folders: <code>%APPDATA%\Safora Browser</code> and <code>%LOCALAPPDATA%\SaforaGuard</code>.</p>
+
+      <p style="margin-top: 50px"><a href="index.html">← Back to Safora</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom" style="margin-top:0;border:0;padding-top:0">
+      <span>© 2026 Safora</span>
+      <a href="index.html" style="color:#d0e6da">Home</a>
+    </div>
+  </footer>
+</body>
+</html>
