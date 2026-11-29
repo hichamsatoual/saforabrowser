@@ -64,7 +64,12 @@
   function renderCount() {
     if (downloads == null) return;
     const fmt = new Intl.NumberFormat(numberLocale());
-    $$('.js-count-num').forEach((el) => (el.textContent = fmt.format(Math.round(shownCount))));
+    const n = Math.round(shownCount);
+    $$('.js-count-num').forEach((el) => (el.textContent = fmt.format(n)));
+    // "1 download" (singular) vs "2 downloads"
+    const one = lang === 'en' ? 'download' : (I18N[lang] && I18N[lang].cta_download_one) || english.cta_downloads;
+    const many = lang === 'en' ? english.cta_downloads : (I18N[lang] && I18N[lang].cta_downloads) || english.cta_downloads;
+    $$('.js-count-label').forEach((el) => (el.textContent = n === 1 ? one : many));
   }
 
   function animateCount(target) {
