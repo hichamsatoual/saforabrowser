@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="assets/brand/safora-logo.svg" alt="Safora Browser" width="420" /></p>
+<p align="center"><img src="assets/brand/safora-logo.svg" alt="Safora Browser" width="420" /></p>
 
 # Safora Browser — website
 
@@ -30,6 +30,8 @@ all-time total of installer downloads from these releases (it stays hidden until
 | `robots.txt`, `sitemap.xml` | Search engines |
 
 ## Updating
+
+- **After changing CSS or JavaScript:** raise the `?v=` number on the `style.css` and `.js` links in `index.html` and `privacy.html` (for example to today's date), so browsers load the new files at once.
 
 - **New version:** publish the installer as a GitHub Release here, then update `version` and `sizeMB` in `js/config.js`.
 - **Texts:** English in `index.html`, Arabic and French in `js/i18n.js` (same keys).
