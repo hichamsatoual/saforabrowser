@@ -1,0 +1,8 @@
+{
+  "name": "saforabrowser",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  // keep variables that are set in the Cloudflare dashboard
+  "keep_vars": true,
+  "assets": { "directory": ".", "binding": "ASSETS" }
+}

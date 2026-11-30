@@ -27,6 +27,7 @@ all-time total of installer downloads from these releases (it stays hidden until
 | `css/style.css` | Design |
 | `assets/` | Logo, favicons, screenshots, social sharing image |
 | `_headers` | Cloudflare Pages security and cache headers |
+| `worker/index.js`, `wrangler.jsonc` | Cloudflare Worker: serves the site and the tag (`GTM_ID` secret) |
 | `robots.txt`, `sitemap.xml` | Search engines |
 
 ## Updating
