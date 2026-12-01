@@ -38,7 +38,8 @@
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
     window.dataLayer.push({ event: 'safora_consent', safora_consent: 'granted' });
     const s = document.createElement('script');
-    s.src = '/site-tag.js';
+    // Tag Manager preview only works with the container served by Google itself.
+    s.src = '/site-tag.js' + (/[?&]gtm_debug=/.test(location.search) ? '?preview' : '');
     s.async = true;
     document.head.appendChild(s);
   }

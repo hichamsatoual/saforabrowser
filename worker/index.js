@@ -11,10 +11,17 @@ const script = (body, cache) => new Response(body, {
 
 export default {
   async fetch(request, env) {
-    if (new URL(request.url).pathname !== '/site-tag.js') return env.ASSETS.fetch(request);
+    const url = new URL(request.url);
+    if (url.pathname !== '/site-tag.js') return env.ASSETS.fetch(request);
 
     const id = (env.GTM_ID || '').trim();
     if (!/^GTM-[A-Z0-9]+$/.test(id)) return script('', 'no-store');
+    if (url.searchParams.has('preview')) {
+      return new Response(null, {
+        status: 302,
+        headers: { Location: `https://www.googletagmanager.com/gtm.js?id=${id}`, 'Cache-Control': 'no-store' },
+      });
+    }
     try {
       const res = await fetch(`https://www.googletagmanager.com/gtm.js?id=${id}`, {
         cf: { cacheTtl: 900, cacheEverything: true },
