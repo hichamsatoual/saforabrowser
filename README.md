@@ -23,6 +23,9 @@ all-time total of installer downloads from these releases (it stays hidden until
 | `privacy.html` | Privacy policy |
 | `js/config.js` | Settings: GitHub repository, version, installer size |
 | `js/i18n.js` | Arabic and French translations |
+| `js/consent.js` | Cookie banner (EN/AR/FR); loads the tag only after consent |
+| `js/meta.js` | Meta Pixel, loaded by Tag Manager after consent |
+| `js/privacy.js` | Language switch of the privacy page |
 | `js/main.js` | Language switch, download button, download counter, animations |
 | `css/style.css` | Design |
 | `assets/` | Logo, favicons, screenshots, social sharing image |

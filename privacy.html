@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="assets/brand/favicon.ico" sizes="any" />
   <link rel="canonical" href="https://saforabrowser.com/privacy" />
-  <link rel="stylesheet" href="css/style.css?v=20261129" />
+  <link rel="stylesheet" href="css/style.css?v=20261201" />
   <style>
     .doc { padding: 130px 0 90px; }
     .doc h1 { font-size: clamp(34px, 5vw, 50px); font-weight: 800; }
@@ -19,25 +19,32 @@
     .doc code { background: var(--mint); padding: 2px 7px; border-radius: 6px; font-size: 15px; }
     .callout { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 26px; margin-top: 30px; box-shadow: var(--shadow); }
   </style>
-  <script src="/js/tag.js?v=20261130" defer></script>
-  <script src="/site-tag.js" defer></script>
+  <script src="/js/consent.js?v=20261201" defer></script>
 </head>
 <body>
   <header class="nav scrolled">
     <div class="container nav-inner">
       <a href="index.html" class="brand"><img src="assets/brand/safora-icon.svg" alt="" width="36" height="36" /><span>Safora</span></a>
-      <div class="nav-right"><a href="index.html#download" class="btn btn-sm btn-cta">Download</a></div>
+      <div class="nav-right">
+        <div class="lang" role="group" aria-label="Language">
+          <button data-lang="en">EN</button>
+          <button data-lang="ar">ع</button>
+          <button data-lang="fr">FR</button>
+        </div>
+        <a href="index.html#download" class="btn btn-sm btn-cta" data-en="Download" data-ar="تنزيل" data-fr="Télécharger">Download</a>
+      </div>
     </div>
   </header>
 
   <main class="doc">
-    <div class="container narrow">
+    <div class="container narrow" data-doc="en">
       <h1>Privacy Policy</h1>
       <p class="lead">Safora is built to protect you, not to watch you.</p>
 
       <div class="callout">
-        <strong>In short:</strong> Safora has no account, no analytics and no tracking. Your browsing history,
+        <strong>In short:</strong> the Safora app has no account, no analytics and no tracking. Your browsing history,
         settings and blocked attempts stay on your computer. The AI image filter runs on your computer — no image is ever uploaded.
+        This website uses Google and Meta tools only if you accept them.
       </div>
 
       <h2>What stays on your computer</h2>
@@ -61,20 +68,95 @@
       </ul>
 
       <h2>This website</h2>
-      <p>This website sets no cookies. It uses <strong>Cloudflare Web Analytics</strong> to count visits; it does not use cookies, does not track you across websites and does not collect personal data. To show the download counter, your browser asks GitHub's public API for release information; GitHub's own privacy policy applies to that request. Your language choice is remembered in your browser's local storage.</p>
+      <p>This section is about saforabrowser.com only. The Safora app contains no Google or Meta code.</p>
+      <ul>
+        <li><strong>Always:</strong> Cloudflare Web Analytics counts visits without cookies. To show the download counter, your browser asks GitHub's public API for release information; GitHub's own privacy policy applies. Your language and cookie choices are remembered in your browser's local storage.</li>
+        <li><strong>Only if you accept:</strong> Google Analytics, Google Ads and the Meta Pixel are loaded. They set cookies (such as <code>_ga</code>, <code>_gcl_au</code> and <code>_fbp</code>) and receive your IP address, browser details, the page you visit, the ad you came from and whether you click a download button. We use this to count visits and measure our ads. Google and Meta may process this data in other countries, and may use it under their own policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>.</li>
+        <li><strong>What we leave off:</strong> we do not build remarketing audiences and do not send your name, email or phone number.</li>
+      </ul>
+      <p style="margin-top: 14px">You can change your mind at any time: <a href="#" class="js-consent-open">Cookie settings</a>. If you decline, nothing from Google or Meta is loaded.</p>
 
       <h2>Deleting your data</h2>
       <p>Uninstall Safora, then delete these folders: <code>%APPDATA%\Safora Browser</code> and <code>%LOCALAPPDATA%\SaforaGuard</code>.</p>
 
       <p style="margin-top: 50px"><a href="index.html">← Back to Safora</a></p>
     </div>
+    <div class="container narrow hidden" data-doc="ar" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية</h1>
+      <p class="lead">صُمّم Safora ليحميك، لا ليراقبك.</p>
+      <div class="callout"><strong>باختصار:</strong> لا يحتوي تطبيق Safora على حساب ولا تحليلات ولا تتبع. سجل تصفحك وإعداداتك والمحاولات المحظورة تبقى على حاسوبك. يعمل فلتر الصور بالذكاء الاصطناعي على حاسوبك، ولا تُرفع أي صورة أبداً. أما هذا الموقع فلا يستخدم أدوات Google وMeta إلا إذا وافقت.</div>
+      <h2>ما يبقى على حاسوبك</h2>
+      <ul>
+        <li>سجل التصفح والمفضلة وقائمة التنزيلات والإعدادات</li>
+        <li>سجل المحاولات المحظورة</li>
+        <li>كلمة المرور (تُحفظ فقط كبصمة مشفّرة آمنة، وليس كنص واضح أبداً)</li>
+        <li>كل صورة يفحصها فلتر الصور</li>
+      </ul>
+      <h2>ما يمر عبر الإنترنت</h2>
+      <ul>
+        <li><strong>المواقع التي تزورها</strong>، كما في أي متصفح.</li>
+        <li><strong>طلبات DNS</strong> تُرسل إلى DNS العائلي من Cloudflare (<code>family.cloudflare-dns.com</code>) لحظر المواقع الإباحية.</li>
+        <li><strong>تحديثات قائمة الحظر</strong> تُنزَّل مرة في الأسبوع تقريباً.</li>
+        <li><strong>قوائم حظر الإعلانات</strong> تُنزَّل مرة في الأسبوع تقريباً.</li>
+        <li><strong>أيقونات المواقع</strong> في المفضلة تُحمَّل من خدمة الأيقونات في DuckDuckGo.</li>
+        <li><strong>تحديثات التطبيق</strong> يُتحقق منها عبر GitHub Releases.</li>
+        <li><strong>الإضافات</strong> التي تختار تثبيتها تُنزَّل من Chrome Web Store.</li>
+        <li><strong>رسائل المحاسبة</strong>، فقط إذا فعّلتها. تُرسل من بريدك <em>أنت</em> إلى الشريك الذي تختاره <em>أنت</em>، وتتضمن اسم الموقع وسبب المحاولات المحظورة وتغييرات الإعدادات وملخصاً أسبوعياً. وتُشفَّر كلمة مرور تطبيق البريد بحماية بيانات Windows.</li>
+      </ul>
+      <h2>هذا الموقع</h2>
+      <p>يخص هذا القسم موقع saforabrowser.com فقط. لا يحتوي تطبيق Safora على أي شيفرة من Google أو Meta.</p>
+      <ul>
+        <li><strong>دائماً:</strong> تحصي خدمة Cloudflare Web Analytics الزيارات بدون ملفات تعريف ارتباط. ولعرض عدّاد التنزيلات يطلب متصفحك معلومات الإصدارات من واجهة GitHub العامة، وتسري على ذلك سياسة خصوصية GitHub. ويُحفظ اختيارك للغة ولملفات تعريف الارتباط في التخزين المحلي لمتصفحك.</li>
+        <li><strong>فقط إذا وافقت:</strong> تُحمَّل Google Analytics وGoogle Ads وMeta Pixel. وهي تضع ملفات تعريف ارتباط (مثل <code>_ga</code> و<code>_gcl_au</code> و<code>_fbp</code>) وتتلقى عنوان IP ومعلومات متصفحك والصفحة التي تزورها والإعلان الذي أتيت منه وما إذا نقرت على زر التنزيل. نستخدم ذلك لإحصاء الزيارات وقياس إعلاناتنا. وقد تعالج Google وMeta هذه البيانات في بلدان أخرى، وقد تستخدمانها وفق سياساتهما: <a href="https://policies.google.com/privacy">Google</a>، <a href="https://www.facebook.com/privacy/policy/">Meta</a>.</li>
+        <li><strong>ما لا نستخدمه:</strong> لا ننشئ جماهير لإعادة الاستهداف ولا نرسل اسمك أو بريدك أو رقم هاتفك.</li>
+      </ul>
+      <p style="margin-top: 14px">يمكنك تغيير رأيك في أي وقت: <a href="#" class="js-consent-open">إعدادات ملفات تعريف الارتباط</a>. إذا رفضت فلن يُحمَّل أي شيء من Google أو Meta.</p>
+      <h2>حذف بياناتك</h2>
+      <p>ألغِ تثبيت Safora، ثم احذف هذين المجلدين: <code dir="ltr">%APPDATA%\Safora Browser</code> و<code dir="ltr">%LOCALAPPDATA%\SaforaGuard</code>.</p>
+      <p style="margin-top: 50px"><a href="index.html">العودة إلى Safora</a></p>
+    </div>
+    <div class="container narrow hidden" data-doc="fr" lang="fr">
+      <h1>Politique de confidentialité</h1>
+      <p class="lead">Safora est conçu pour vous protéger, pas pour vous surveiller.</p>
+      <div class="callout"><strong>En bref :</strong> l'application Safora n'a ni compte, ni outil d'analyse, ni pistage. Votre historique, vos réglages et vos tentatives bloquées restent sur votre ordinateur. Le filtre d'images par IA tourne sur votre ordinateur : aucune image n'est jamais envoyée. Ce site web n'utilise les outils de Google et Meta que si vous acceptez.</div>
+      <h2>Ce qui reste sur votre ordinateur</h2>
+      <ul>
+        <li>Votre historique, vos favoris, votre liste de téléchargements et vos réglages</li>
+        <li>L'historique de vos tentatives bloquées</li>
+        <li>Votre mot de passe (conservé uniquement sous forme d'empreinte sécurisée, jamais en clair)</li>
+        <li>Chaque image vérifiée par le filtre d'images</li>
+      </ul>
+      <h2>Ce qui passe par internet</h2>
+      <ul>
+        <li><strong>Les sites que vous visitez</strong>, comme avec tout navigateur.</li>
+        <li><strong>Les requêtes DNS</strong> vont au DNS familial de Cloudflare (<code>family.cloudflare-dns.com</code>) pour bloquer les sites pour adultes.</li>
+        <li><strong>Les mises à jour de la liste de blocage</strong> sont téléchargées environ une fois par semaine.</li>
+        <li><strong>Les listes anti-publicité</strong> sont téléchargées environ une fois par semaine.</li>
+        <li><strong>Les icônes des sites</strong> en favoris sont chargées depuis le service d'icônes de DuckDuckGo.</li>
+        <li><strong>Les mises à jour de l'application</strong> sont vérifiées sur GitHub Releases.</li>
+        <li><strong>Les extensions</strong> que vous choisissez d'installer sont téléchargées depuis le Chrome Web Store.</li>
+        <li><strong>Les e-mails de responsabilité</strong>, uniquement si vous les activez. Ils sont envoyés depuis <em>votre propre</em> compte e-mail au partenaire que <em>vous</em> choisissez, et contiennent le nom du site et la raison des tentatives bloquées, les changements de réglages et un résumé hebdomadaire. Le mot de passe d'application de votre messagerie est chiffré avec la protection des données de Windows.</li>
+      </ul>
+      <h2>Ce site web</h2>
+      <p>Cette section concerne uniquement saforabrowser.com. L'application Safora ne contient aucun code Google ou Meta.</p>
+      <ul>
+        <li><strong>Toujours :</strong> Cloudflare Web Analytics compte les visites sans cookies. Pour afficher le compteur de téléchargements, votre navigateur interroge l'API publique de GitHub ; la politique de confidentialité de GitHub s'applique. Vos choix de langue et de cookies sont conservés dans le stockage local de votre navigateur.</li>
+        <li><strong>Uniquement si vous acceptez :</strong> Google Analytics, Google Ads et le Pixel Meta sont chargés. Ils déposent des cookies (comme <code>_ga</code>, <code>_gcl_au</code> et <code>_fbp</code>) et reçoivent votre adresse IP, les informations de votre navigateur, la page visitée, la publicité d'où vous venez et le fait que vous cliquiez ou non sur un bouton de téléchargement. Cela nous sert à compter les visites et à mesurer nos publicités. Google et Meta peuvent traiter ces données dans d'autres pays et les utiliser selon leurs propres politiques : <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>.</li>
+        <li><strong>Ce que nous n'utilisons pas :</strong> nous ne créons pas d'audiences de reciblage et n'envoyons ni votre nom, ni votre e-mail, ni votre numéro de téléphone.</li>
+      </ul>
+      <p style="margin-top: 14px">Vous pouvez changer d'avis à tout moment : <a href="#" class="js-consent-open">Paramètres des cookies</a>. Si vous refusez, rien n'est chargé depuis Google ou Meta.</p>
+      <h2>Supprimer vos données</h2>
+      <p>Désinstallez Safora, puis supprimez ces dossiers : <code>%APPDATA%\Safora Browser</code> et <code>%LOCALAPPDATA%\SaforaGuard</code>.</p>
+      <p style="margin-top: 50px"><a href="index.html">← Retour à Safora</a></p>
+    </div>
   </main>
 
   <footer class="footer">
     <div class="container footer-bottom" style="margin-top:0;border:0;padding-top:0">
       <span>© 2026 Safora</span>
-      <a href="index.html" style="color:#d0e6da">Home</a>
+      <a href="index.html" style="color:#d0e6da" data-en="Home" data-ar="الرئيسية" data-fr="Accueil">Home</a>
     </div>
   </footer>
+  <script src="js/privacy.js?v=20261201"></script>
 </body>
 </html>
